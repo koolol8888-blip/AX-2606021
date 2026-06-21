@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="건양대학교 AI 진로체험 - 다섯 가지 질문으로 만나는 나의 10년 후">
+  <title>MY 2036 — 건양대학교 AI 진로체험</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gugi&family=Kirang+Haerang&family=Noto+Sans+KR:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="final-overrides.css">
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+  <header class="topbar">
+    <a class="logo" href="#top"><span class="logo-bars"><i></i><i></i><i></i></span><span><b>건양대학교</b><small>KYUNGYANG UNIVERSITY</small></span></a>
+    <nav><a href="#about">ABOUT</a><a href="#quiz">MY 2036</a><a href="#paths">PATHS</a></nav>
+    <a class="top-cta" href="#quiz">START TEST <span>↗</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-noise"></div>
+      <div class="collage" aria-hidden="true">
+        <div class="tile t1"><span>FUTURE</span><b>2036</b></div>
+        <div class="tile t2"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="tile t3"><span>QUESTION</span><b>WHAT IF?</b></div>
+        <div class="tile t4"><div class="target"></div></div>
+        <div class="tile t5"><span>KY</span><b>MAKE<br>IT REAL</b></div>
+        <div class="tile t6"><div class="wave"></div></div>
+        <div class="tile t7"><span>YOUR<br>FIELD</span><b>∞</b></div>
+        <div class="tile t8"><span>NOW → NEXT</span></div>
+      </div>
+      <div class="future-hand" aria-hidden="true"><div class="finger f1"></div><div class="finger f2"></div><div class="finger f3"></div><div class="finger f4"></div><div class="palm"></div><div class="wrist"></div><span>TOUCH<br>YOUR<br>FUTURE</span></div>
+      <div class="hero-copy">
+        <p class="kicker">AI CAREER EXPLORATION / KYUNGYANG UNIVERSITY</p>
+        <h1>WE ARE A STORY<br>OF <em>FUTURES</em><br>IN THE MAKING</h1>
+        <p>다섯 가지 질문으로 발견하는 나의 10년 후.<br>상상은 AI가, 현실은 건양대가.</p>
+      </div>
+      <div class="hero-side left">\ DISCOVER&nbsp;&nbsp; \ CHOOSE&nbsp;&nbsp; \ GROW</div>
+      <div class="hero-side right">\ NONSAN&nbsp;&nbsp; <b>● LIVE</b>&nbsp;&nbsp; MY 2036</div>
+      <a class="hero-start" href="#quiz"><span>START</span><b>나의 미래 해석 시작하기</b><i>↓</i></a>
+    </section>
+
+    <section class="palette-band" aria-label="캠페인 컬러 팔레트"><i></i><i></i><i></i><i></i><i></i></section>
+
+    <section class="about" id="about">
+      <p class="section-no">01 — ABOUT THE EXPERIENCE</p>
+      <h2>사진 한 장보다<br><span>나를 설명하는 문장</span>이 더 오래 남으니까.</h2>
+      <div class="about-copy"><p>학과 이름 하나만으로 미래를 정하지 않습니다. 관심 분야, 일하는 방식, 중요하게 여기는 가치와 원하는 환경을 함께 읽어 나만의 진로 서사를 만듭니다.</p><p>결과는 정답이 아니라 대화의 시작입니다. 결과 리포트에서 추천 진로와 키워드를 확인하고, 건양대학교에서 경험할 다음 단계를 찾아보세요.</p></div>
+    </section>
+
+    <section class="quiz" id="quiz">
+      <div class="quiz-head">
+        <div><p class="section-no light">02 — BUILD YOUR 2036</p><h2>나만의 10년 후</h2></div>
+        <div class="progress"><span id="progress-label">01 / 05</span><div><i id="progress-bar"></i></div><small>약 2분</small></div>
+      </div>
+
+      <form id="future-form" class="quiz-shell">
+        <section class="question active" data-step="1">
+          <div class="q-index">Q1</div>
+          <div class="q-main"><p class="q-kicker">LET'S BEGIN</p><h3>당신의 미래를<br>어떤 이름으로 기록할까요?</h3><label class="text-field"><span>이름</span><input id="student-name" name="name" maxlength="12" placeholder="이름을 입력해 주세요" autocomplete="off" required></label><p class="privacy">입력 정보는 브라우저 안에서만 사용되며 외부로 전송되지 않습니다.</p></div>
+        </section>
+
+        <section class="question" data-step="2">
+          <div class="q-index">Q2</div>
+          <div class="q-main"><p class="q-kicker">FIELD & CAREER</p><h3>지금 가장 마음이 가는<br>학과와 진로는 무엇인가요?</h3>
+            <div class="dual-fields">
+              <label class="select-field"><span>건양대학교 관심 학과</span><select id="department" name="department" required><option value="">학과를 선택해 주세요</option>
+                <optgroup label="의학·간호"><option>의학과</option><option>데이터의학과</option><option>간호학과</option></optgroup>
+                <optgroup label="보건의료"><option>물리치료학과</option><option>작업치료학과</option><option>병원경영학과</option><option>안경광학과</option><option>임상병리학과</option><option>방사선학과</option><option>치위생학과</option><option>응급구조학과</option><option>의공학과</option><option>의료IT공학과</option><option>재활퍼스널트레이닝학과</option></optgroup>
+                <optgroup label="바이오·제약"><option>의약바이오학과</option><option>임상의약바이오학과</option><option>임상의약학과</option><option>제약생명공학과</option><option>식품생명공학과</option><option>의료신소재학과</option></optgroup>
+                <optgroup label="AI·IT·공학"><option>인공지능학과</option><option>융합IT학과</option><option>스마트보안학과</option><option>국방반도체공학과</option><option>드론기계학과</option><option>유무인항공학과</option><option>방위산업공학부 방위산업공학전공</option><option>방위산업공학부 재난안전소방학전공</option></optgroup>
+                <optgroup label="군사·국방"><option>군사학과</option><option>국제군사학과</option></optgroup>
+                <optgroup label="상담·복지·교육"><option>사회복지학과</option><option>심리상담치료학과</option><option>아동교육학과</option></optgroup>
+                <optgroup label="경영·글로벌·관광"><option>글로벌경영학과</option><option>마케팅비즈니스학과</option><option>금융학과</option><option>세무학과</option><option>호텔관광학과</option><option>국제의료관광학과</option><option>글로벌헬스케어서비스학과</option><option>글로벌프론티어학과</option></optgroup>
+                <optgroup label="문화·디자인·스포츠"><option>K-문화산업학과</option><option>디지털콘텐츠학과</option><option>시각디자인학과</option><option>융합디자인학과</option><option>의료공간디자인학과</option><option>휴먼사이언스학부 글로벌의료뷰티학전공</option><option>휴먼사이언스학부 스포츠의학전공</option></optgroup>
+              </select></label>
+              <label class="text-field"><span>희망 진로 또는 직업</span><input id="future-job" name="job" list="career-list" maxlength="30" placeholder="직접 입력하거나 추천 진로 선택" required><datalist id="career-list"></datalist></label>
+            </div>
+            <div class="career-suggestions" id="career-suggestions" aria-live="polite"><p>학과를 선택하면 관련 진로가 표시됩니다.</p></div>
+            <p class="source-note">학과명은 건양대학교 공식 홈페이지 기준이며 실제 입시 모집단위와 다를 수 있습니다.</p>
+          </div>
+        </section>
+
+        <section class="question" data-step="3">
+          <div class="q-index">Q3</div><div class="q-main"><p class="q-kicker">HOW YOU WORK</p><h3>어떤 방식으로 문제를 풀 때<br>가장 나답다고 느끼나요?</h3><div class="choice-grid">
+            <label><input type="radio" name="style" value="people" required><span><b>사람과 대화하며</b><small>공감하고 연결하며 답을 찾는다</small><i>01</i></span></label>
+            <label><input type="radio" name="style" value="analysis"><span><b>자료를 분석하며</b><small>근거와 패턴으로 답을 찾는다</small><i>02</i></span></label>
+            <label><input type="radio" name="style" value="create"><span><b>새롭게 만들며</b><small>아이디어를 형태로 구현한다</small><i>03</i></span></label>
+            <label><input type="radio" name="style" value="action"><span><b>현장에서 움직이며</b><small>빠르게 실행하고 개선한다</small><i>04</i></span></label>
+          </div></div>
+        </section>
+
+        <section class="question" data-step="4">
+          <div class="q-index">Q4</div><div class="q-main"><p class="q-kicker">WHAT MATTERS</p><h3>10년 후의 일에서<br>가장 놓치고 싶지 않은 것은?</h3>
+            <div class="choice-grid values">
+            <label><input type="radio" name="value" value="impact" required><span><b>사람과 사회에 주는 영향</b><small>내 일이 누군가의 삶을 바꾸는 것</small><i>IMPACT</i></span></label>
+            <label><input type="radio" name="value" value="growth"><span><b>계속 배우는 성장</b><small>새로운 전문성을 넓혀가는 것</small><i>GROWTH</i></span></label>
+            <label><input type="radio" name="value" value="stability"><span><b>신뢰할 수 있는 안정</b><small>꾸준히 전문성을 발휘하는 것</small><i>STABLE</i></span></label>
+            <label><input type="radio" name="value" value="freedom"><span><b>주도적으로 만드는 자유</b><small>나만의 방식과 관점을 펼치는 것</small><i>OWN WAY</i></span></label>
+          </div></div>
+        </section>
+
+        <section class="question" data-step="5">
+          <div class="q-index">Q5</div><div class="q-main"><p class="q-kicker">YOUR FUTURE SCENE</p><h3>당신이 가장 생생하게<br>상상하는 미래의 장면은?</h3><div class="scene-grid">
+            <label><input type="radio" name="scene" value="care" required><span class="scene care"><i>+</i></span><b>사람 가까이에서</b><small>병원·상담·교육·복지 현장</small></label>
+            <label><input type="radio" name="scene" value="lab"><span class="scene lab"><i>⌁</i></span><b>연구와 기술의 최전선에서</b><small>연구실·데이터·개발 환경</small></label>
+            <label><input type="radio" name="scene" value="field"><span class="scene field"><i>↗</i></span><b>역동적인 현장에서</b><small>안전·국방·항공·프로젝트 현장</small></label>
+            <label><input type="radio" name="scene" value="global"><span class="scene global"><i>◎</i></span><b>세상과 연결된 무대에서</b><small>글로벌·경영·문화·콘텐츠 환경</small></label>
+          </div></div>
+        </section>
+
+        <section class="question result" data-step="6" aria-live="polite">
+          <div class="result-top"><div><p class="q-kicker">YOUR FUTURE INTERPRETATION / 2036</p><h3><span id="result-name">당신</span>님의 10년 후는<br><em id="result-title">가능성을 연결하는 전문가</em>입니다.</h3></div><button type="button" class="restart">↻ 다시 해보기</button></div>
+          <div class="result-layout">
+            <aside class="result-card"><header><span>KYUNGYANG UNIVERSITY</span><b>MY 2036</b></header><div class="color-signature" id="color-signature"><i></i><i></i><i></i><i></i><i></i></div><div class="result-code">FUTURE TYPE <b id="result-code">CONNECTOR / P</b></div><div class="mini-profile"><small>NAME</small><b id="mini-name">YOUR NAME</b><small>DEPARTMENT</small><b id="mini-dept">MY FIELD</b><small>CAREER</small><b id="mini-job">MY FUTURE</b></div><footer>PERSONAL FUTURE REPORT <span>2036 / KY</span></footer></aside>
+            <article class="interpretation">
+              <section><p class="report-label">01 / CORE INTERPRETATION</p><h4 id="core-heading">당신은 사람과 가능성 사이를 연결합니다.</h4><p id="core-text"></p></section>
+              <section><p class="report-label">02 / HOW YOU WILL WORK</p><h4 id="work-heading"></h4><p id="work-text"></p></section>
+              <section><p class="report-label">03 / A DAY IN 2036</p><h4>10년 후, 이런 하루를 보내고 있을 가능성이 큽니다.</h4><p id="future-scene-text"></p></section>
+              <section class="keywords-section"><p class="report-label">04 / YOUR GROWTH KEYWORDS</p><div id="keyword-list" class="keyword-list"></div></section>
+              <section class="paths-section"><p class="report-label">05 / EXPLORE NEXT</p><h4>함께 탐색해 볼 진로</h4><div id="related-paths" class="related-paths"></div></section>
+              <section class="next-action"><span>NEXT STEP</span><p id="next-action-text"></p><a href="#paths">건양대 성장 경로 살펴보기 →</a></section>
+            </article>
+          </div>
+          <p class="result-disclaimer">이 결과는 입력한 응답을 바탕으로 구성한 진로 탐색용 해석이며, 적성검사나 진로 결정을 대체하지 않습니다.</p>
+        </section>
+
+        <div class="quiz-nav" id="quiz-nav"><button type="button" class="prev" disabled>← PREV</button><p>답변을 선택하면 다음 단계로 이동할 수 있습니다.</p><button type="button" class="next">NEXT →</button></div>
+      </form>
+    </section>
+
+    <section class="paths" id="paths"><p class="section-no">03 — FROM IMAGINATION TO REALITY</p><h2>결과를 읽었다면,<br>이제 경험으로 확인할 차례.</h2><div class="path-row"><article><span>01</span><h3>학과 탐색</h3><p>관심 학과의 교육과정과 졸업 후 진로를 살펴봅니다.</p></article><article><span>02</span><h3>진로 상담</h3><p>내 해석 결과를 바탕으로 궁금한 점을 구체화합니다.</p></article><article><span>03</span><h3>캠퍼스 체험</h3><p>논산 캠퍼스의 배움과 생활을 직접 경험합니다.</p></article></div></section>
+  </main>
+
+  <footer><div class="logo"><span class="logo-bars"><i></i><i></i><i></i></span><span><b>건양대학교</b><small>KYUNGYANG UNIVERSITY</small></span></div><p>AI CAREER EXPLORATION<br>PROTOTYPE / 2026</p><a href="#top">BACK TO TOP ↑</a></footer>
+  <div class="toast" role="status">답변을 선택해 주세요.</div>
+  <script src="app.js"></script>
+</body>
+</html>
